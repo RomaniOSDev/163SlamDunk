@@ -3,33 +3,113 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		301FBDF02FD0BAD80019443E /* ChallengeTrackerCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDAC2FD0BAD80019443E /* ChallengeTrackerCell.swift */; };
+		301FBDF12FD0BAD80019443E /* PlayerRosterCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDAD2FD0BAD80019443E /* PlayerRosterCell.swift */; };
+		301FBDF22FD0BAD80019443E /* PracticeSessionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDAE2FD0BAD80019443E /* PracticeSessionCell.swift */; };
+		301FBDF32FD0BAD80019443E /* ShotTimelineCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDAF2FD0BAD80019443E /* ShotTimelineCell.swift */; };
+		301FBDF42FD0BAD80019443E /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB02FD0BAD80019443E /* StatCard.swift */; };
+		301FBDF52FD0BAD80019443E /* TopPlayerRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB12FD0BAD80019443E /* TopPlayerRow.swift */; };
+		301FBDF62FD0BAD80019443E /* ZoneStatCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB22FD0BAD80019443E /* ZoneStatCell.swift */; };
+		301FBDF72FD0BAD80019443E /* Color+SlamDunk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB42FD0BAD80019443E /* Color+SlamDunk.swift */; };
+		301FBDF82FD0BAD80019443E /* CalendarGateEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB62FD0BAD80019443E /* CalendarGateEvaluator.swift */; };
+		301FBDF92FD0BAD80019443E /* DeferredLaunchCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB72FD0BAD80019443E /* DeferredLaunchCanvas.swift */; };
+		301FBDFA2FD0BAD80019443E /* LaunchDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB82FD0BAD80019443E /* LaunchDestination.swift */; };
+		301FBDFB2FD0BAD80019443E /* LaunchFlowDebugOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDB92FD0BAD80019443E /* LaunchFlowDebugOptions.swift */; };
+		301FBDFC2FD0BAD80019443E /* LaunchFlowLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBA2FD0BAD80019443E /* LaunchFlowLogger.swift */; };
+		301FBDFD2FD0BAD80019443E /* LaunchFlowResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBB2FD0BAD80019443E /* LaunchFlowResolver.swift */; };
+		301FBDFE2FD0BAD80019443E /* LaunchFlowSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBC2FD0BAD80019443E /* LaunchFlowSecrets.swift */; };
+		301FBDFF2FD0BAD80019443E /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBD2FD0BAD80019443E /* LaunchSessionStore.swift */; };
+		301FBE002FD0BAD80019443E /* LaunchStagingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBE2FD0BAD80019443E /* LaunchStagingState.swift */; };
+		301FBE012FD0BAD80019443E /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDBF2FD0BAD80019443E /* RemoteEntryProbe.swift */; };
+		301FBE022FD0BAD80019443E /* RemoteEntryURLComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC02FD0BAD80019443E /* RemoteEntryURLComposer.swift */; };
+		301FBE032FD0BAD80019443E /* RootWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC12FD0BAD80019443E /* RootWindowPresenter.swift */; };
+		301FBE042FD0BAD80019443E /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC22FD0BAD80019443E /* WebDocumentSurfaceView.swift */; };
+		301FBE052FD0BAD80019443E /* BasketballModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC42FD0BAD80019443E /* BasketballModels.swift */; };
+		301FBE062FD0BAD80019443E /* AppMarketingCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC62FD0BAD80019443E /* AppMarketingCopy.swift */; };
+		301FBE072FD0BAD80019443E /* AppLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC82FD0BAD80019443E /* AppLink.swift */; };
+		301FBE082FD0BAD80019443E /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDC92FD0BAD80019443E /* DateFormatting.swift */; };
+		301FBE092FD0BAD80019443E /* SlamDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDCA2FD0BAD80019443E /* SlamDesign.swift */; };
+		301FBE0A2FD0BAD80019443E /* SlamDunkViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDCC2FD0BAD80019443E /* SlamDunkViewModel.swift */; };
+		301FBE0B2FD0BAD80019443E /* AddChallengeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDCE2FD0BAD80019443E /* AddChallengeSheet.swift */; };
+		301FBE0C2FD0BAD80019443E /* ChallengesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDCF2FD0BAD80019443E /* ChallengesView.swift */; };
+		301FBE0D2FD0BAD80019443E /* PlayerDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDD12FD0BAD80019443E /* PlayerDashboardView.swift */; };
+		301FBE0E2FD0BAD80019443E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDD32FD0BAD80019443E /* HomeView.swift */; };
+		301FBE0F2FD0BAD80019443E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDD52FD0BAD80019443E /* OnboardingView.swift */; };
+		301FBE102FD0BAD80019443E /* AddPlayerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDD72FD0BAD80019443E /* AddPlayerSheet.swift */; };
+		301FBE112FD0BAD80019443E /* PlayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDD82FD0BAD80019443E /* PlayersView.swift */; };
+		301FBE122FD0BAD80019443E /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDDA2FD0BAD80019443E /* SessionDetailView.swift */; };
+		301FBE132FD0BAD80019443E /* SessionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDDB2FD0BAD80019443E /* SessionsView.swift */; };
+		301FBE142FD0BAD80019443E /* StartSessionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDDC2FD0BAD80019443E /* StartSessionSheet.swift */; };
+		301FBE152FD0BAD80019443E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDDE2FD0BAD80019443E /* SettingsView.swift */; };
+		301FBE162FD0BAD80019443E /* AddShotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDE02FD0BAD80019443E /* AddShotView.swift */; };
+		301FBE172FD0BAD80019443E /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDE22FD0BAD80019443E /* StatsView.swift */; };
+		301FBE182FD0BAD80019443E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDE52FD0BAD80019443E /* AppDelegate.swift */; };
+		301FBE192FD0BAD80019443E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDE72FD0BAD80019443E /* ContentView.swift */; };
+		301FBE1A2FD0BAD80019443E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDED2FD0BAD80019443E /* SceneDelegate.swift */; };
+		301FBE1B2FD0BAD80019443E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301FBDEE2FD0BAD80019443E /* ViewController.swift */; };
+		301FBE1C2FD0BAD80019443E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 301FBDE62FD0BAD80019443E /* Assets.xcassets */; };
+		301FBE1E2FD0BAD80019443E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 301FBDEA2FD0BAD80019443E /* LaunchScreen.storyboard */; };
+		301FBE1F2FD0BAD80019443E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 301FBDEC2FD0BAD80019443E /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		300F82792FB50AE400A41BC2 /* 163SlamDunk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 163SlamDunk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		301FBDAC2FD0BAD80019443E /* ChallengeTrackerCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeTrackerCell.swift; sourceTree = "<group>"; };
+		301FBDAD2FD0BAD80019443E /* PlayerRosterCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerRosterCell.swift; sourceTree = "<group>"; };
+		301FBDAE2FD0BAD80019443E /* PracticeSessionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionCell.swift; sourceTree = "<group>"; };
+		301FBDAF2FD0BAD80019443E /* ShotTimelineCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotTimelineCell.swift; sourceTree = "<group>"; };
+		301FBDB02FD0BAD80019443E /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		301FBDB12FD0BAD80019443E /* TopPlayerRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopPlayerRow.swift; sourceTree = "<group>"; };
+		301FBDB22FD0BAD80019443E /* ZoneStatCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneStatCell.swift; sourceTree = "<group>"; };
+		301FBDB42FD0BAD80019443E /* Color+SlamDunk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+SlamDunk.swift"; sourceTree = "<group>"; };
+		301FBDB62FD0BAD80019443E /* CalendarGateEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarGateEvaluator.swift; sourceTree = "<group>"; };
+		301FBDB72FD0BAD80019443E /* DeferredLaunchCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeferredLaunchCanvas.swift; sourceTree = "<group>"; };
+		301FBDB82FD0BAD80019443E /* LaunchDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDestination.swift; sourceTree = "<group>"; };
+		301FBDB92FD0BAD80019443E /* LaunchFlowDebugOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowDebugOptions.swift; sourceTree = "<group>"; };
+		301FBDBA2FD0BAD80019443E /* LaunchFlowLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowLogger.swift; sourceTree = "<group>"; };
+		301FBDBB2FD0BAD80019443E /* LaunchFlowResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowResolver.swift; sourceTree = "<group>"; };
+		301FBDBC2FD0BAD80019443E /* LaunchFlowSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowSecrets.swift; sourceTree = "<group>"; };
+		301FBDBD2FD0BAD80019443E /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		301FBDBE2FD0BAD80019443E /* LaunchStagingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchStagingState.swift; sourceTree = "<group>"; };
+		301FBDBF2FD0BAD80019443E /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		301FBDC02FD0BAD80019443E /* RemoteEntryURLComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryURLComposer.swift; sourceTree = "<group>"; };
+		301FBDC12FD0BAD80019443E /* RootWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootWindowPresenter.swift; sourceTree = "<group>"; };
+		301FBDC22FD0BAD80019443E /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
+		301FBDC42FD0BAD80019443E /* BasketballModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasketballModels.swift; sourceTree = "<group>"; };
+		301FBDC62FD0BAD80019443E /* AppMarketingCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMarketingCopy.swift; sourceTree = "<group>"; };
+		301FBDC82FD0BAD80019443E /* AppLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLink.swift; sourceTree = "<group>"; };
+		301FBDC92FD0BAD80019443E /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		301FBDCA2FD0BAD80019443E /* SlamDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamDesign.swift; sourceTree = "<group>"; };
+		301FBDCC2FD0BAD80019443E /* SlamDunkViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamDunkViewModel.swift; sourceTree = "<group>"; };
+		301FBDCE2FD0BAD80019443E /* AddChallengeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddChallengeSheet.swift; sourceTree = "<group>"; };
+		301FBDCF2FD0BAD80019443E /* ChallengesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesView.swift; sourceTree = "<group>"; };
+		301FBDD12FD0BAD80019443E /* PlayerDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDashboardView.swift; sourceTree = "<group>"; };
+		301FBDD32FD0BAD80019443E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		301FBDD52FD0BAD80019443E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		301FBDD72FD0BAD80019443E /* AddPlayerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPlayerSheet.swift; sourceTree = "<group>"; };
+		301FBDD82FD0BAD80019443E /* PlayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersView.swift; sourceTree = "<group>"; };
+		301FBDDA2FD0BAD80019443E /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDetailView.swift; sourceTree = "<group>"; };
+		301FBDDB2FD0BAD80019443E /* SessionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsView.swift; sourceTree = "<group>"; };
+		301FBDDC2FD0BAD80019443E /* StartSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartSessionSheet.swift; sourceTree = "<group>"; };
+		301FBDDE2FD0BAD80019443E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		301FBDE02FD0BAD80019443E /* AddShotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddShotView.swift; sourceTree = "<group>"; };
+		301FBDE22FD0BAD80019443E /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		301FBDE52FD0BAD80019443E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		301FBDE62FD0BAD80019443E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		301FBDE72FD0BAD80019443E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		301FBDE82FD0BAD80019443E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		301FBDE92FD0BAD80019443E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		301FBDEB2FD0BAD80019443E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		301FBDED2FD0BAD80019443E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		301FBDEE2FD0BAD80019443E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9F0A47860FC87A6D6A926B16 /* Pods-163SlamDunk.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-163SlamDunk.debug.xcconfig"; path = "Target Support Files/Pods-163SlamDunk/Pods-163SlamDunk.debug.xcconfig"; sourceTree = "<group>"; };
+		CA5FFA763C85CCD404562C2E /* Pods_163SlamDunk.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_163SlamDunk.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE6D4E1FA1EAE8177111A1D7 /* Pods-163SlamDunk.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-163SlamDunk.release.xcconfig"; path = "Target Support Files/Pods-163SlamDunk/Pods-163SlamDunk.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		300F828B2FB50AE600A41BC2 /* Exceptions for "163SlamDunk" folder in "163SlamDunk" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 300F82782FB50AE400A41BC2 /* 163SlamDunk */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		300F827B2FB50AE400A41BC2 /* 163SlamDunk */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				300F828B2FB50AE600A41BC2 /* Exceptions for "163SlamDunk" folder in "163SlamDunk" target */,
-			);
-			path = 163SlamDunk;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		300F82762FB50AE400A41BC2 /* Frameworks */ = {
@@ -45,8 +125,10 @@
 		300F82702FB50AE400A41BC2 = {
 			isa = PBXGroup;
 			children = (
-				300F827B2FB50AE400A41BC2 /* 163SlamDunk */,
+				301FBDEF2FD0BAD80019443E /* 163SlamDunk */,
 				300F827A2FB50AE400A41BC2 /* Products */,
+				7A42C33A6122F138B9DD54A3 /* Pods */,
+				7F51D8C8CA6AC012B3EAF263 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +140,214 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		301FBDB32FD0BAD80019443E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDAC2FD0BAD80019443E /* ChallengeTrackerCell.swift */,
+				301FBDAD2FD0BAD80019443E /* PlayerRosterCell.swift */,
+				301FBDAE2FD0BAD80019443E /* PracticeSessionCell.swift */,
+				301FBDAF2FD0BAD80019443E /* ShotTimelineCell.swift */,
+				301FBDB02FD0BAD80019443E /* StatCard.swift */,
+				301FBDB12FD0BAD80019443E /* TopPlayerRow.swift */,
+				301FBDB22FD0BAD80019443E /* ZoneStatCell.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		301FBDB52FD0BAD80019443E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDB42FD0BAD80019443E /* Color+SlamDunk.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		301FBDC32FD0BAD80019443E /* LaunchFlow */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDB62FD0BAD80019443E /* CalendarGateEvaluator.swift */,
+				301FBDB72FD0BAD80019443E /* DeferredLaunchCanvas.swift */,
+				301FBDB82FD0BAD80019443E /* LaunchDestination.swift */,
+				301FBDB92FD0BAD80019443E /* LaunchFlowDebugOptions.swift */,
+				301FBDBA2FD0BAD80019443E /* LaunchFlowLogger.swift */,
+				301FBDBB2FD0BAD80019443E /* LaunchFlowResolver.swift */,
+				301FBDBC2FD0BAD80019443E /* LaunchFlowSecrets.swift */,
+				301FBDBD2FD0BAD80019443E /* LaunchSessionStore.swift */,
+				301FBDBE2FD0BAD80019443E /* LaunchStagingState.swift */,
+				301FBDBF2FD0BAD80019443E /* RemoteEntryProbe.swift */,
+				301FBDC02FD0BAD80019443E /* RemoteEntryURLComposer.swift */,
+				301FBDC12FD0BAD80019443E /* RootWindowPresenter.swift */,
+				301FBDC22FD0BAD80019443E /* WebDocumentSurfaceView.swift */,
+			);
+			path = LaunchFlow;
+			sourceTree = "<group>";
+		};
+		301FBDC52FD0BAD80019443E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDC42FD0BAD80019443E /* BasketballModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		301FBDC72FD0BAD80019443E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDC62FD0BAD80019443E /* AppMarketingCopy.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		301FBDCB2FD0BAD80019443E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDC82FD0BAD80019443E /* AppLink.swift */,
+				301FBDC92FD0BAD80019443E /* DateFormatting.swift */,
+				301FBDCA2FD0BAD80019443E /* SlamDesign.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		301FBDCD2FD0BAD80019443E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDCC2FD0BAD80019443E /* SlamDunkViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		301FBDD02FD0BAD80019443E /* Challenges */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDCE2FD0BAD80019443E /* AddChallengeSheet.swift */,
+				301FBDCF2FD0BAD80019443E /* ChallengesView.swift */,
+			);
+			path = Challenges;
+			sourceTree = "<group>";
+		};
+		301FBDD22FD0BAD80019443E /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDD12FD0BAD80019443E /* PlayerDashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		301FBDD42FD0BAD80019443E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDD32FD0BAD80019443E /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		301FBDD62FD0BAD80019443E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDD52FD0BAD80019443E /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		301FBDD92FD0BAD80019443E /* Players */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDD72FD0BAD80019443E /* AddPlayerSheet.swift */,
+				301FBDD82FD0BAD80019443E /* PlayersView.swift */,
+			);
+			path = Players;
+			sourceTree = "<group>";
+		};
+		301FBDDD2FD0BAD80019443E /* Sessions */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDDA2FD0BAD80019443E /* SessionDetailView.swift */,
+				301FBDDB2FD0BAD80019443E /* SessionsView.swift */,
+				301FBDDC2FD0BAD80019443E /* StartSessionSheet.swift */,
+			);
+			path = Sessions;
+			sourceTree = "<group>";
+		};
+		301FBDDF2FD0BAD80019443E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDDE2FD0BAD80019443E /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		301FBDE12FD0BAD80019443E /* Shots */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDE02FD0BAD80019443E /* AddShotView.swift */,
+			);
+			path = Shots;
+			sourceTree = "<group>";
+		};
+		301FBDE32FD0BAD80019443E /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDE22FD0BAD80019443E /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		301FBDE42FD0BAD80019443E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDD02FD0BAD80019443E /* Challenges */,
+				301FBDD22FD0BAD80019443E /* Dashboard */,
+				301FBDD42FD0BAD80019443E /* Home */,
+				301FBDD62FD0BAD80019443E /* Onboarding */,
+				301FBDD92FD0BAD80019443E /* Players */,
+				301FBDDD2FD0BAD80019443E /* Sessions */,
+				301FBDDF2FD0BAD80019443E /* Settings */,
+				301FBDE12FD0BAD80019443E /* Shots */,
+				301FBDE32FD0BAD80019443E /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		301FBDEF2FD0BAD80019443E /* 163SlamDunk */ = {
+			isa = PBXGroup;
+			children = (
+				301FBDB32FD0BAD80019443E /* Components */,
+				301FBDB52FD0BAD80019443E /* Extensions */,
+				301FBDC32FD0BAD80019443E /* LaunchFlow */,
+				301FBDC52FD0BAD80019443E /* Models */,
+				301FBDC72FD0BAD80019443E /* Resources */,
+				301FBDCB2FD0BAD80019443E /* Utilities */,
+				301FBDCD2FD0BAD80019443E /* ViewModels */,
+				301FBDE42FD0BAD80019443E /* Views */,
+				301FBDE52FD0BAD80019443E /* AppDelegate.swift */,
+				301FBDE62FD0BAD80019443E /* Assets.xcassets */,
+				301FBDE72FD0BAD80019443E /* ContentView.swift */,
+				301FBDE82FD0BAD80019443E /* Info.plist */,
+				301FBDEA2FD0BAD80019443E /* LaunchScreen.storyboard */,
+				301FBDEC2FD0BAD80019443E /* Main.storyboard */,
+				301FBDED2FD0BAD80019443E /* SceneDelegate.swift */,
+				301FBDEE2FD0BAD80019443E /* ViewController.swift */,
+			);
+			path = 163SlamDunk;
+			sourceTree = "<group>";
+		};
+		7A42C33A6122F138B9DD54A3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9F0A47860FC87A6D6A926B16 /* Pods-163SlamDunk.debug.xcconfig */,
+				DE6D4E1FA1EAE8177111A1D7 /* Pods-163SlamDunk.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		7F51D8C8CA6AC012B3EAF263 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CA5FFA763C85CCD404562C2E /* Pods_163SlamDunk.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +355,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 300F828C2FB50AE600A41BC2 /* Build configuration list for PBXNativeTarget "163SlamDunk" */;
 			buildPhases = (
+				7E155E1CD48B81360F2B675D /* [CP] Check Pods Manifest.lock */,
 				300F82752FB50AE400A41BC2 /* Sources */,
 				300F82762FB50AE400A41BC2 /* Frameworks */,
 				300F82772FB50AE400A41BC2 /* Resources */,
@@ -73,12 +364,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				300F827B2FB50AE400A41BC2 /* 163SlamDunk */,
-			);
 			name = 163SlamDunk;
-			packageProductDependencies = (
-			);
 			productName = 163SlamDunk;
 			productReference = 300F82792FB50AE400A41BC2 /* 163SlamDunk.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +385,7 @@
 				};
 			};
 			buildConfigurationList = 300F82742FB50AE400A41BC2 /* Build configuration list for PBXProject "163SlamDunk" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +393,6 @@
 				Base,
 			);
 			mainGroup = 300F82702FB50AE400A41BC2;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 300F827A2FB50AE400A41BC2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +407,116 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				301FBE1C2FD0BAD80019443E /* Assets.xcassets in Resources */,
+				301FBE1E2FD0BAD80019443E /* LaunchScreen.storyboard in Resources */,
+				301FBE1F2FD0BAD80019443E /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7E155E1CD48B81360F2B675D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-163SlamDunk-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		300F82752FB50AE400A41BC2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				301FBDF02FD0BAD80019443E /* ChallengeTrackerCell.swift in Sources */,
+				301FBDF12FD0BAD80019443E /* PlayerRosterCell.swift in Sources */,
+				301FBDF22FD0BAD80019443E /* PracticeSessionCell.swift in Sources */,
+				301FBDF32FD0BAD80019443E /* ShotTimelineCell.swift in Sources */,
+				301FBDF42FD0BAD80019443E /* StatCard.swift in Sources */,
+				301FBDF52FD0BAD80019443E /* TopPlayerRow.swift in Sources */,
+				301FBDF62FD0BAD80019443E /* ZoneStatCell.swift in Sources */,
+				301FBDF72FD0BAD80019443E /* Color+SlamDunk.swift in Sources */,
+				301FBDF82FD0BAD80019443E /* CalendarGateEvaluator.swift in Sources */,
+				301FBDF92FD0BAD80019443E /* DeferredLaunchCanvas.swift in Sources */,
+				301FBDFA2FD0BAD80019443E /* LaunchDestination.swift in Sources */,
+				301FBDFB2FD0BAD80019443E /* LaunchFlowDebugOptions.swift in Sources */,
+				301FBDFC2FD0BAD80019443E /* LaunchFlowLogger.swift in Sources */,
+				301FBDFD2FD0BAD80019443E /* LaunchFlowResolver.swift in Sources */,
+				301FBDFE2FD0BAD80019443E /* LaunchFlowSecrets.swift in Sources */,
+				301FBDFF2FD0BAD80019443E /* LaunchSessionStore.swift in Sources */,
+				301FBE002FD0BAD80019443E /* LaunchStagingState.swift in Sources */,
+				301FBE012FD0BAD80019443E /* RemoteEntryProbe.swift in Sources */,
+				301FBE022FD0BAD80019443E /* RemoteEntryURLComposer.swift in Sources */,
+				301FBE032FD0BAD80019443E /* RootWindowPresenter.swift in Sources */,
+				301FBE042FD0BAD80019443E /* WebDocumentSurfaceView.swift in Sources */,
+				301FBE052FD0BAD80019443E /* BasketballModels.swift in Sources */,
+				301FBE062FD0BAD80019443E /* AppMarketingCopy.swift in Sources */,
+				301FBE072FD0BAD80019443E /* AppLink.swift in Sources */,
+				301FBE082FD0BAD80019443E /* DateFormatting.swift in Sources */,
+				301FBE092FD0BAD80019443E /* SlamDesign.swift in Sources */,
+				301FBE0A2FD0BAD80019443E /* SlamDunkViewModel.swift in Sources */,
+				301FBE0B2FD0BAD80019443E /* AddChallengeSheet.swift in Sources */,
+				301FBE0C2FD0BAD80019443E /* ChallengesView.swift in Sources */,
+				301FBE0D2FD0BAD80019443E /* PlayerDashboardView.swift in Sources */,
+				301FBE0E2FD0BAD80019443E /* HomeView.swift in Sources */,
+				301FBE0F2FD0BAD80019443E /* OnboardingView.swift in Sources */,
+				301FBE102FD0BAD80019443E /* AddPlayerSheet.swift in Sources */,
+				301FBE112FD0BAD80019443E /* PlayersView.swift in Sources */,
+				301FBE122FD0BAD80019443E /* SessionDetailView.swift in Sources */,
+				301FBE132FD0BAD80019443E /* SessionsView.swift in Sources */,
+				301FBE142FD0BAD80019443E /* StartSessionSheet.swift in Sources */,
+				301FBE152FD0BAD80019443E /* SettingsView.swift in Sources */,
+				301FBE162FD0BAD80019443E /* AddShotView.swift in Sources */,
+				301FBE172FD0BAD80019443E /* StatsView.swift in Sources */,
+				301FBE182FD0BAD80019443E /* AppDelegate.swift in Sources */,
+				301FBE192FD0BAD80019443E /* ContentView.swift in Sources */,
+				301FBE1A2FD0BAD80019443E /* SceneDelegate.swift in Sources */,
+				301FBE1B2FD0BAD80019443E /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		301FBDEA2FD0BAD80019443E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				301FBDE92FD0BAD80019443E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		301FBDEC2FD0BAD80019443E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				301FBDEB2FD0BAD80019443E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		300F828D2FB50AE600A41BC2 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F0A47860FC87A6D6A926B16 /* Pods-163SlamDunk.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +524,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 163SlamDunk/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PolyPracticeAI+";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-63SlamDunk";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dav.p0l8r5ct1c389;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		300F828E2FB50AE600A41BC2 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE6D4E1FA1EAE8177111A1D7 /* Pods-163SlamDunk.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +562,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 163SlamDunk/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "PolyPracticeAI+";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-63SlamDunk";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dav.p0l8r5ct1c389;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
